@@ -1,0 +1,205 @@
+:root{
+	--color-negro:#282d33;
+	--color-texto:#898989;
+	--fondo-footer:#30363d;
+}
+
+body{
+	font-family:'Catamaran', sans-serif;
+	color:var(--color-texto);
+	background:#fff;
+	margin:0;
+}
+
+h1,h2,h3,h4,h5,h6{
+	color:var(--color-negro);
+	font-weight:600;
+}
+
+header{
+	background:#fff;
+}
+
+.navbar{
+	padding:10px 0;
+}
+
+.navbar-brand img{
+	width:70px;
+}
+
+.navbar-nav .nav-link{
+	margin-left:15px;
+	font-weight:500;
+	color:var(--color-negro);
+	font-size:14px;
+}
+
+.hero{
+	padding:0;
+	margin:0;
+	background:none;
+}
+
+.hero .container{
+	max-width:100%;
+	padding:0;
+}
+
+.hero .carousel{
+	width:100%;
+	margin:0;
+	border-radius:0;
+	overflow:hidden;
+}
+
+.carousel-inner,
+.carousel-item{
+	background:none;
+}
+
+.carousel-item{
+	height:550px;
+}
+
+.carousel-item img{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+	display:block;
+}
+
+.carousel-caption{
+	top:45%;
+	left:50%;
+	transform:translate(-50%,-50%);
+	width:100%;
+	text-align:center;
+	padding:0 20px;
+	z-index:2;
+}
+
+.carousel-caption h1{
+	font-size:48px;
+	color:#fff;
+	margin-bottom:15px;
+	font-weight:600;
+}
+
+.carousel-caption p{
+	color:#fff;
+	font-size:16px;
+	margin-bottom:25px;
+	font-weight:400;
+}
+
+.carousel-indicators{
+	bottom:20px;
+}
+
+.carousel-indicators [data-bs-target]{
+	width:10px;
+	height:10px;
+	border-radius:50%;
+}
+
+.btn{
+	border-radius:30px;
+	padding:10px 25px;
+	font-weight:600;
+}
+
+.btn-light{
+	background:#fff;
+	border:none;
+	color:#000;
+}
+
+section{
+	padding:70px 0;
+	background:#fff;
+}
+
+.intro img{
+	margin-bottom:20px;
+	border-radius:4px;
+}
+
+.intro h5{
+	margin-bottom:10px;
+	font-weight:600;
+}
+
+.intro p{
+	font-size:14px;
+	font-weight:400;
+}
+
+.services{
+	border-top:1px solid #eee;
+}
+
+.services img{
+	width:90px;
+	margin-bottom:15px;
+}
+
+.services h6{
+	font-weight:600;
+	margin-bottom:5px;
+}
+
+.services p{
+	font-size:14px;
+	font-weight:400;
+}
+
+.cta{
+	margin:0;
+	max-width:100%;
+	border-radius:0;
+	padding:80px 0;
+	background:linear-gradient(rgba(255,0,120,0.7),rgba(255,180,0,0.7)),
+	url('../img/home-grid-banner.jpg');
+	background-size:cover;
+	background-position:center;
+	color:#fff;
+	text-align:center;
+}
+
+.cta .container{
+	max-width:100%;
+	padding:0;
+}
+
+.cta h2{
+	font-size:36px;
+	margin-bottom:15px;
+	color:#fff;
+	font-weight:600;
+}
+
+.cta p{
+	margin-bottom:20px;
+	color:#fff;
+	font-weight:400;
+}
+
+.clients img{
+	max-width:120px;
+	opacity:0.7;
+	transition:0.3s;
+}
+
+.clients img:hover{
+	opacity:1;
+	transform:scale(1.05);
+}
+
+footer{
+	background:var(--fondo-footer);
+	color:#aaa;
+	text-align:center;
+	padding:20px;
+	font-size:13px;
+}
